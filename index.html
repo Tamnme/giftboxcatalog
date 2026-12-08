@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Ấm Xuân 2027 — Catalog Quà Tết Doanh Nghiệp</title>
+  <meta property="og:title" content="Ấm Xuân 2027 — Bộ Sưu Tập Quà Tết Doanh Nghiệp" />
+  <meta property="og:description" content="In logo miễn phí từ 20 hộp · Xuất hóa đơn VAT 8–10% · Chiết khấu sỉ đến 25% · Giao đa điểm toàn quốc." />
+  <meta property="og:image" content="./assets/hero.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #F5EAD8;
+      --paper-light: #FBF5EA;
+      --paper-warm: #EDE0C7;
+      --wood-dark: #3D2212;
+      --wood: #684027;
+      --wood-soft: #8D6449;
+      --persimmon: #C24122;
+      --persimmon-deep: #992E14;
+      --marigold: #E5A934;
+      --marigold-soft: #F7DDA2;
+      --ceramic: #425E86;
+      --border: #DFCCB0;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    ::selection { background: var(--persimmon); color: var(--paper-light); }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Be Vietnam Pro", sans-serif;
+      background: var(--paper);
+      color: var(--wood-dark);
+      line-height: 1.55;
+      padding-bottom: 96px;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    .tnum { font-variant-numeric: tabular-nums; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 18px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background 0.18s ease, transform 0.2s var(--ease), border-color 0.18s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn:focus-visible { outline: 2px solid var(--ceramic); outline-offset: 2px; }
+    .btn-primary { background: var(--persimmon); color: var(--paper-light); }
+    .btn-primary:hover { background: var(--persimmon-deep); }
+    .btn-marigold { background: var(--marigold); color: var(--wood-dark); }
+    .btn-marigold:hover { background: #EEB84A; }
+    .btn-subtle { background: var(--paper); color: var(--wood-dark); border-color: var(--border); }
+    .btn-subtle:hover { background: var(--paper-warm); }
+    .btn-picked { background: var(--wood-dark); color: var(--marigold-soft); border-color: var(--wood-dark); }
+
+    /* Sticky header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(245, 234, 216, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-in {
+      height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-family: "Playfair Display", serif;
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: var(--wood-dark);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+    }
+    .brand span { color: var(--persimmon); }
+    .topbar .btn { padding: 8px 15px; font-size: 0.82rem; }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 460px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      background: var(--wood-dark);
+      border-bottom: 3px solid var(--marigold);
+    }
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+    }
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(61, 34, 18, 0.18) 0%, rgba(61, 34, 18, 0.64) 52%, rgba(42, 20, 10, 0.94) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      padding: 44px 0 32px;
+      color: var(--paper-light);
+    }
+    .trust-scroll {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin-bottom: 18px;
+    }
+    .trust-scroll::-webkit-scrollbar { display: none; }
+    .trust-pill {
+      flex-shrink: 0;
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(251, 245, 234, 0.14);
+      border: 1px solid rgba(247, 221, 162, 0.38);
+      color: var(--marigold-soft);
+    }
+    .hero h1 {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(1.95rem, 6vw, 3.15rem);
+      line-height: 1.13;
+      letter-spacing: -0.015em;
+      margin-bottom: 12px;
+      text-wrap: balance;
+    }
+    .hero h1 em { color: var(--marigold-soft); font-style: italic; }
+    .hero p {
+      color: #F0DFC6;
+      font-size: 0.94rem;
+      max-width: 52ch;
+      margin-bottom: 22px;
+    }
+
+    /* Sticky filter bar */
+    .filter-bar {
+      position: sticky;
+      top: 58px;
+      z-index: 25;
+      background: rgba(245, 234, 216, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 0;
+    }
+    .chips {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      padding: 0 18px;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip {
+      flex-shrink: 0;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--paper-light);
+      color: var(--wood);
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .chip[aria-pressed="true"] {
+      background: var(--wood-dark);
+      border-color: var(--wood-dark);
+      color: var(--marigold-soft);
+    }
+
+    /* Editorial lookbook feed */
+    .feed {
+      padding: 26px 0 44px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: var(--paper-light);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .card-photo {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: var(--paper-warm);
+      cursor: pointer;
+    }
+    .card-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s var(--ease);
+    }
+    .card:hover .card-photo img { transform: scale(1.03); }
+    .badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(251, 245, 234, 0.94);
+      color: var(--ceramic);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(66, 94, 134, 0.2);
+    }
+    .discount-tag {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(61, 34, 18, 0.88);
+      color: var(--marigold-soft);
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .card-body {
+      padding: 16px 18px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      cursor: pointer;
+    }
+    .card h2 {
+      font-family: "Playfair Display", serif;
+      font-size: 1.32rem;
+      line-height: 1.22;
+      color: var(--wood-dark);
+    }
+    .price {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--persimmon);
+      white-space: nowrap;
+    }
+    .summary {
+      font-size: 0.85rem;
+      color: var(--wood);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    /* B2B Process */
+    .process {
+      background: var(--paper-light);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 36px 0;
+    }
+    .process h2 {
+      font-family: "Playfair Display", serif;
+      font-size: 1.55rem;
+      color: var(--wood-dark);
+      margin-bottom: 18px;
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+    .step {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .step strong { display: block; font-size: 0.92rem; color: var(--persimmon); margin-bottom: 4px; }
+    .step p { font-size: 0.84rem; color: var(--wood); }
+
+    footer {
+      padding: 28px 0 36px;
+      font-size: 0.86rem;
+      color: var(--wood-soft);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    footer a { color: var(--wood-dark); font-weight: 600; text-decoration: none; }
+
+    /* Slide-up bottom sheet */
+    .sheet-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(34, 18, 9, 0.56);
+      backdrop-filter: blur(4px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+    .sheet-backdrop.open { opacity: 1; pointer-events: auto; }
+
+    .sheet {
+      position: fixed;
+      left: 50%;
+      bottom: 0;
+      z-index: 101;
+      width: 100%;
+      max-width: 560px;
+      max-height: 90dvh;
+      background: var(--paper-light);
+      border-radius: 22px 22px 0 0;
+      border-top: 2px solid var(--marigold);
+      transform: translate(-50%, 100%);
+      transition: transform 0.34s var(--ease);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 -16px 48px rgba(34, 18, 9, 0.28);
+    }
+    .sheet.open { transform: translate(-50%, 0); }
+    .sheet-handle {
+      padding: 10px 0 6px;
+      display: flex;
+      justify-content: center;
+      position: relative;
+      background: var(--paper-light);
+    }
+    .sheet-handle::before {
+      content: "";
+      width: 42px;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--border);
+    }
+    .sheet-close {
+      position: absolute;
+      right: 14px;
+      top: 8px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--paper);
+      color: var(--wood-dark);
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+    .sheet-scroll {
+      overflow-y: auto;
+      padding: 4px 20px 24px;
+      flex: 1;
+    }
+    .sheet-photo {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 14px;
+      margin-bottom: 16px;
+      border: 1px solid var(--border);
+    }
+    .sheet-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+    .sheet h2 {
+      font-family: "Playfair Display", serif;
+      font-size: 1.5rem;
+      line-height: 1.2;
+      color: var(--wood-dark);
+    }
+    .sheet-price {
+      font-size: 1.38rem;
+      font-weight: 700;
+      color: var(--persimmon);
+      white-space: nowrap;
+    }
+    .sheet-sub {
+      font-size: 0.82rem;
+      color: var(--wood-soft);
+      margin-bottom: 14px;
+    }
+    .sheet-story {
+      font-size: 0.9rem;
+      color: var(--wood);
+      margin-bottom: 16px;
+    }
+    .sheet-section-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ceramic);
+      margin-bottom: 8px;
+    }
+    .sheet-table {
+      list-style: none;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 6px 14px;
+      margin-bottom: 16px;
+    }
+    .sheet-table li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 0;
+      font-size: 0.88rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .sheet-table li:last-child { border-bottom: 0; }
+    .sheet-table span:last-child { color: var(--wood-soft); font-weight: 600; }
+
+    .tier-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .tier-cell {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 8px;
+      text-align: center;
+    }
+    .tier-cell strong { display: block; font-size: 0.82rem; color: var(--wood-dark); }
+    .tier-cell span { font-size: 0.92rem; font-weight: 700; color: var(--persimmon); }
+
+    .sheet-footer {
+      border-top: 1px solid var(--border);
+      background: var(--paper-light);
+      padding: 12px 18px calc(12px + env(safe-area-inset-bottom));
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 10px;
+    }
+
+    /* Floating multi-box Zalo shortlist bar */
+    .shortlist-bar {
+      position: fixed;
+      left: 50%;
+      bottom: calc(14px + env(safe-area-inset-bottom));
+      transform: translate(-50%, 24px);
+      z-index: 60;
+      width: calc(100% - 28px);
+      max-width: 520px;
+      background: var(--wood-dark);
+      color: var(--paper-light);
+      border: 1.5px solid var(--marigold);
+      border-radius: 16px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 12px 32px rgba(42, 22, 10, 0.34);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.25s var(--ease);
+    }
+    .shortlist-bar.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translate(-50%, 0);
+    }
+    .shortlist-text { font-size: 0.82rem; line-height: 1.3; }
+    .shortlist-text strong { display: block; color: var(--marigold-soft); font-size: 0.86rem; }
+    .shortlist-bar .btn-marigold { padding: 9px 14px; font-size: 0.82rem; flex-shrink: 0; }
+
+    @media (max-width: 640px) {
+      .hero { min-height: 420px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#">Ấm Xuân <span>2027</span></a>
+      <a class="btn btn-primary" id="topZalo" href="#" target="_blank" rel="noopener">Zalo Báo Giá</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img class="hero-img" src="./assets/hero.webp" width="1200" height="900" fetchpriority="high" alt="Bàn trà ngày xuân với hộp quà Tết và gốm Bát Tràng" />
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="wrap">
+        <div class="trust-scroll">
+          <span class="trust-pill">In logo miễn phí từ 20 hộp</span>
+          <span class="trust-pill">Xuất hóa đơn VAT 8–10%</span>
+          <span class="trust-pill">Giao đa điểm toàn quốc</span>
+          <span class="trust-pill">Đủ giấy ATVSTP</span>
+        </div>
+        <h1>Gửi Chút <em>Ấm Áp</em> Ngày Xuân Đến Từng Đối Tác</h1>
+        <p>Chạm vào từng hộp để xem chi tiết thành phần, bảng chiết khấu sỉ và gửi yêu cầu báo giá trực tiếp qua Zalo.</p>
+        <a class="btn btn-marigold" href="#catalog">Xem 6 Mẫu Hộp Quà ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="filter-bar">
+    <div class="chips" id="filterChips" role="group" aria-label="Lọc theo đối tượng"></div>
+  </div>
+
+  <main class="wrap feed" id="catalog"></main>
+
+  <section class="process">
+    <div class="wrap">
+      <h2>Quy Trình Đặt Hàng Doanh Nghiệp</h2>
+      <div class="steps">
+        <div class="step"><strong>1. Chốt mẫu &amp; chiết khấu</strong><p>Gửi mã hộp &amp; số lượng qua Zalo để nhận báo giá sỉ trong 15 phút.</p></div>
+        <div class="step"><strong>2. Lên mockup logo 24h</strong><p>Miễn phí thiết kế vị trí ép kim logo &amp; thiệp chúc Tết từ 20 hộp.</p></div>
+        <div class="step"><strong>3. Duyệt hộp mẫu thực tế</strong><p>Gửi mẫu đến văn phòng kiểm tra chất lượng trước khi sản xuất.</p></div>
+        <div class="step"><strong>4. Giao hàng &amp; xuất VAT</strong><p>Đóng gói chống sốc, giao đa điểm và xuất đủ hóa đơn VAT 8–10%.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="wrap">
+    <div><strong>Ấm Xuân Gift</strong> — Catalog Quà Tết Doanh Nghiệp 2027</div>
+    <div>Hotline / Zalo B2B: <a id="footerZalo" href="#" target="_blank" rel="noopener">0909 000 111</a></div>
+  </footer>
+
+  <!-- Multi-box shortlist bar -->
+  <div class="shortlist-bar" id="shortlistBar" aria-live="polite">
+    <div class="shortlist-text" id="shortlistText"></div>
+    <a class="btn btn-marigold" id="shortlistZalo" href="#" target="_blank" rel="noopener">Gửi Zalo ngay</a>
+  </div>
+
+  <!-- Slide-up bottom sheet -->
+  <div class="sheet-backdrop" id="sheetBackdrop"></div>
+  <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+    <div class="sheet-handle">
+      <button class="sheet-close" id="sheetClose" type="button" aria-label="Đóng">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="sheet-scroll" id="sheetBody"></div>
+    <div class="sheet-footer" id="sheetFooter"></div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="./supabase-config.js"></script>
+  <script src="./catalog-core.js"></script>
+  <script>
+    let CONFIG = { ...CatalogCore.DEFAULT_CONFIG };
+    let BOXES = CatalogCore.DEFAULT_BOXES.slice();
+    const { escapeHtml, sanitizeImageUrl } = CatalogCore;
+
+    function getTabs() {
+      return [
+        ["all", `Tất cả (${BOXES.length})`],
+        ["staff", "Nhân viên (< 700k)"],
+        ["partner", "Đối tác (950k–1.3M)"],
+        ["vip", "VIP (> 1.8M)"]
+      ];
+    }
+
+    let activeFilter = "all";
+    const shortlist = new Set();
+    let openBoxId = null;
+
+    function zaloBaseUrl() {
+      return `https://zalo.me/${encodeURIComponent(CONFIG.zaloPhone)}`;
+    }
+
+    function applyConfig() {
+      document.getElementById("topZalo").href = zaloBaseUrl();
+      const footerZalo = document.getElementById("footerZalo");
+      footerZalo.href = zaloBaseUrl();
+      footerZalo.textContent = CONFIG.hotlineDisplay;
+    }
+
+    function zaloSingle(box) {
+      const text = encodeURIComponent(`Chào shop, tôi muốn nhận báo giá sỉ cho ${box.name} (${box.id} - ${box.price}).`);
+      return `${zaloBaseUrl()}?text=${text}`;
+    }
+
+    function zaloMulti() {
+      const names = BOXES.filter(b => shortlist.has(b.id)).map(b => `${b.name} (${b.id})`).join(", ");
+      const text = encodeURIComponent(`Chào shop, tôi muốn nhận báo giá sỉ cho các mẫu: ${names}.`);
+      return `${zaloBaseUrl()}?text=${text}`;
+    }
+
+    function renderFilters() {
+      const el = document.getElementById("filterChips");
+      el.innerHTML = getTabs().map(([k, label]) => `
+        <button class="chip" type="button" data-filter="${escapeHtml(k)}" aria-pressed="${activeFilter === k}">${escapeHtml(label)}</button>
+      `).join("");
+      el.querySelectorAll("[data-filter]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          activeFilter = btn.dataset.filter;
+          renderFilters();
+          renderCatalog();
+        });
+      });
+    }
+
+    function renderCatalog() {
+      const list = activeFilter === "all" ? BOXES : BOXES.filter(b => b.tier === activeFilter);
+      const el = document.getElementById("catalog");
+      if (BOXES.length === 0) {
+        el.innerHTML = '<p class="summary" role="status">Hiện chưa có mẫu hộp nào đang mở bán.</p>';
+        return;
+      }
+      el.innerHTML = list.map(b => {
+        const picked = shortlist.has(b.id);
+        const id = escapeHtml(b.id);
+        const name = escapeHtml(b.name);
+        return `
+          <article class="card">
+            <div class="card-photo" data-open="${id}">
+              <img src="${escapeHtml(sanitizeImageUrl(b.img))}" width="800" height="600" loading="lazy" decoding="async" alt="${name}" />
+              <span class="badge">${escapeHtml(b.tierLabel)}</span>
+              <span class="discount-tag">${escapeHtml(b.discount)}</span>
+            </div>
+            <div class="card-body">
+              <div class="card-head" data-open="${id}">
+                <h2>${name}</h2>
+                <span class="price tnum">${escapeHtml(b.price)}</span>
+              </div>
+              <p class="summary">${escapeHtml(b.items.length)} món · ${escapeHtml(b.summary)}</p>
+              <div class="actions">
+                <button class="btn btn-primary" type="button" data-open="${id}">Xem thành phần &amp; báo giá</button>
+                <button class="btn ${picked ? "btn-picked" : "btn-subtle"}" type="button" data-pick="${id}" aria-pressed="${picked}">
+                  ${picked ? "Đã lưu ✓" : "+ Báo giá"}
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      el.querySelectorAll("[data-open]").forEach(node => {
+        node.addEventListener("click", () => openSheet(node.dataset.open));
+      });
+      el.querySelectorAll("[data-pick]").forEach(btn => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          togglePick(btn.dataset.pick);
+        });
+      });
+    }
+
+    function openSheet(id) {
+      const box = BOXES.find(b => b.id === id);
+      if (!box) return;
+      openBoxId = id;
+      const picked = shortlist.has(box.id);
+      const name = escapeHtml(box.name);
+      document.getElementById("sheetBody").innerHTML = `
+        <img class="sheet-photo" src="${escapeHtml(sanitizeImageUrl(box.img))}" width="800" height="600" alt="${name}" />
+        <div class="sheet-title-row">
+          <h2 id="sheetTitle">${name}</h2>
+          <span class="sheet-price tnum">${escapeHtml(box.price)}</span>
+        </div>
+        <div class="sheet-sub">Mã ${escapeHtml(box.id)} · ${escapeHtml(box.tierLabel)} · Chưa gồm ${escapeHtml(box.vat)} · ${escapeHtml(box.dim)}</div>
+        <p class="sheet-story">${escapeHtml(box.story)}</p>
+        <div class="sheet-section-title">Thành phần bên trong hộp</div>
+        <ul class="sheet-table">
+          ${box.items.map(([k, v]) => `<li><span>${escapeHtml(k)}</span><span>${escapeHtml(v)}</span></li>`).join("")}
+        </ul>
+        <div class="sheet-section-title">Chiết khấu doanh nghiệp (tham khảo)</div>
+        <div class="tier-grid">
+          ${box.tiers.map(([qty, pct]) => `<div class="tier-cell"><strong>${escapeHtml(qty)}</strong><span class="tnum">${escapeHtml(pct)}</span></div>`).join("")}
+        </div>
+      `;
+      document.getElementById("sheetFooter").innerHTML = `
+        <button class="btn ${picked ? "btn-picked" : "btn-subtle"}" type="button" id="sheetPickBtn">
+          ${picked ? "Đã lưu ✓" : "+ Lưu mẫu"}
+        </button>
+        <a class="btn btn-primary" href="${escapeHtml(zaloSingle(box))}" target="_blank" rel="noopener">Nhận báo giá Zalo — ${escapeHtml(box.id)}</a>
+      `;
+      document.getElementById("sheetPickBtn").addEventListener("click", () => {
+        togglePick(box.id);
+        openSheet(box.id);
+      });
+      const sheet = document.getElementById("sheet");
+      sheet.hidden = false;
+      requestAnimationFrame(() => {
+        document.getElementById("sheetBackdrop").classList.add("open");
+        sheet.classList.add("open");
+      });
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeSheet() {
+      openBoxId = null;
+      const sheet = document.getElementById("sheet");
+      document.getElementById("sheetBackdrop").classList.remove("open");
+      sheet.classList.remove("open");
+      document.body.style.overflow = "";
+      setTimeout(() => { if (!openBoxId) sheet.hidden = true; }, 300);
+    }
+
+    function togglePick(id) {
+      if (shortlist.has(id)) shortlist.delete(id);
+      else shortlist.add(id);
+      updateShortlistBar();
+      renderCatalog();
+    }
+
+    function updateShortlistBar() {
+      const bar = document.getElementById("shortlistBar");
+      if (shortlist.size === 0) {
+        bar.classList.remove("show");
+        return;
+      }
+      document.getElementById("shortlistText").innerHTML = `
+        <strong>Đã chọn ${escapeHtml(shortlist.size)} mẫu báo giá</strong>
+        <span>${escapeHtml([...shortlist].join(", "))}</span>
+      `;
+      document.getElementById("shortlistZalo").href = zaloMulti();
+      bar.classList.add("show");
+    }
+
+    document.getElementById("sheetBackdrop").addEventListener("click", closeSheet);
+    document.getElementById("sheetClose").addEventListener("click", closeSheet);
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && openBoxId) closeSheet();
+    });
+
+    async function loadLiveCatalog() {
+      const config = window.SUPABASE_CONFIG;
+      if (CatalogCore.isSupabaseConfigured(config) && window.supabase) {
+        document.getElementById("catalog").innerHTML = '<p class="summary" role="status">Đang tải danh mục hộp quà...</p>';
+        const controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+        const timer = controller ? setTimeout(() => controller.abort(), 5000) : null;
+        try {
+          const sb = window.supabase.createClient(config.url.trim(), config.anonKey.trim());
+          let configQuery = sb.from("site_config").select("zalo_phone, hotline_display").eq("id", 1);
+          let boxesQuery = sb.from("boxes").select("*").eq("is_active", true).order("sort_order", { ascending: true }).order("id", { ascending: true });
+          if (controller) {
+            configQuery = configQuery.abortSignal(controller.signal);
+            boxesQuery = boxesQuery.abortSignal(controller.signal);
+          }
+          const [siteConfig, boxes] = await Promise.all([configQuery.maybeSingle(), boxesQuery]);
+          if (siteConfig.error || boxes.error) throw (siteConfig.error || boxes.error);
+
+          if (Array.isArray(boxes.data)) BOXES = boxes.data.map(CatalogCore.mapRowToBox);
+          if (siteConfig.data) {
+            CONFIG = {
+              zaloPhone: siteConfig.data.zalo_phone,
+              hotlineDisplay: siteConfig.data.hotline_display
+            };
+          }
+        } catch (error) {
+          console.warn("Không thể tải danh mục hộp quà từ Supabase.", error);
+        } finally {
+          if (timer) clearTimeout(timer);
+        }
+      }
+      applyConfig();
+      renderFilters();
+      renderCatalog();
+    }
+
+    loadLiveCatalog();
+  </script>
+</body>
+</html>
